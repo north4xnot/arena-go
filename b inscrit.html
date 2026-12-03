@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">  
+    <script src="inscrtit.js" ></script>
+</head>
+<body>
+    <h3>join our family and take care of your health!</h3><hr>
+    <form onsubmit="return verif(event)">
+        <fieldset>
+            <legend><h4>sign in</h4></legend>
+            <table>
+                <tr>
+                    <td><label>name:</label></td><td><input type="text" placeholder="name" id="name"></td><td rowspan="9"><img src="log.jpg" alt=""></td>
+                </tr>
+                <tr>
+                    <td><label>surname:</label></td><td><input type="text" placeholder="surname" id="surname"></td>
+                </tr>
+                <tr>
+                    <td><label>age:</label></td><td><input type="number" id="age" placeholder="how old are you!"></td>
+                </tr>
+                <tr>
+                    <td>region:<select><option>north-america</option><option>south-america</option><option>africa</option><option>europe</option><option>asia</option><option>australia</option></select></td><td><label>country</label><input type="text" placeholder="country" id="ctr"></td>
+                </tr>
+                <tr>
+                    <td><label>email:</label></td><td><input type="email" placeholder="adress@123.com" id="em"></td>
+                </tr>
+                <tr>
+                    <td><label>phone number:</label></td><td><input type="text" placeholder="phone number" id="tel"></td>
+                </tr>
+                <tr>
+                    <td><label>password:</label></td><td><input type="password" placeholder="password" id="pass"></td>
+                </tr>
+                <tr>
+                    <td><label>confirm password:</label></td><td><input type="password" placeholder="confirmation" id="cpass"></td>
+                </tr>
+                <tr>
+                    <td><label>suggestion:</label></td><td><textarea name="com" id="com" placeholder="commentary"></textarea></td>
+                </tr>
+                <tr>
+                    <td><input type="reset" value="reset"></td><td><input type="submit" value="sign"></td>
+                </tr>
+                <tr><td><p id="res"></p></td></tr>
+            </table>
+        </fieldset>
+        
+    </form>
+    
+</body>
+</html>
